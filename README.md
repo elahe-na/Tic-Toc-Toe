@@ -17,5 +17,5 @@ Here is a brief overview of the class methods:
 * `start()` begins the game loop, processing user input and game updates.
 
 ## Requirements
-To run this project, you will need:
+To run this project, you will need :
 * Python 3.x
